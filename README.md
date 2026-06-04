@@ -172,6 +172,3 @@ Response shape:
 6. **PII** — all emails/phones are synthetic
 7. **Auth** — client-side session only (MVP; not production security)
 
-## License
-
-MIT — assignment MVP.
